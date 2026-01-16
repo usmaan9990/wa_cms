@@ -1,0 +1,85 @@
+# ==========================================
+# Python
+# ==========================================
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+config.yaml
+*.key
+*.pem
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+
+# ==========================================
+# Database & Vector Stores
+# ==========================================
+chroma_db/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# ==========================================
+# n8n
+# ==========================================
+.n8n/database.sqlite
+.n8n/database.sqlite-shm
+.n8n/database.sqlite-wal
+.n8n/binaryData/
+n8n/database.sqlite
+n8n/database.sqlite-shm
+n8n/database.sqlite-wal
+n8n/binaryData/
+
+# Keep n8n workflows (optional - uncomment if you want to track workflows)
+# !.n8n/storage/
+# !n8n/storage/
+
+# ==========================================
+# Node.js
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ==========================================
+# IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Temporary files
+# ==========================================
+*.tmp
+*.bak
+*.backup
